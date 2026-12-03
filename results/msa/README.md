@@ -2,5 +2,5 @@
 
 Multiple sequence alignment for Step 5.
 
-- `msa_<tool>.aln` or `msa_<tool>.fasta`: the alignment file
-- `msa_<tool>.png`: alignment image with conserved regions visible
+- `msa_mafft.aln`: MAFFT v7.511
+- `msa_mafft.png`: alignment image with conserved regions visible
