@@ -15,7 +15,7 @@ The starting protein chosen for this study was the Human Sonic Hedgehog protein 
 | Starting species | *Homo sapiens* |
 | Starting accession | UniProt Q15465 |
 | Novel candidate | ES788491.1_ORF3 |
-| Source organism |  | *Squalus acanthias* (spiny dogfish)
+| Source organism |  | *Squalus acanthias*
 | Source nucleotide record |  | ES788491.1 (EST, clone SA_MX2_12b08; 662 nt), ORF at nt 2-661, + strand, frame 2 
 | Novelty evidence | top hit sonic hedgehog protein, *Heptranchias perlo* (XP_067855347.1), 94.06% identity, E = 2e-149, 100% query cover; no 100% identical hit among top results  |
 | Structure prediction | SWISS-MODEL homology model; GMQE 0.89; QMEANDisCO Global 0.45 |
