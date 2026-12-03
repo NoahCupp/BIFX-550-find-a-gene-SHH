@@ -7,11 +7,13 @@ Author: Noah Cupp GitHub: Noah Cupp
 
 [Two or three sentences: the starting protein you searched with, the novel candidate you found and in which organism, and your key finding.]
 
+The starting protein chosen for this study was the Human Sonic Hedgehog protein (SHH). This protein was chosen for its role in development along with its interesting evolutionary past as a highly conserved gene. The novel candidate gene I found was in *Squalus_acanthias* along with its candidate ID ES788491.1. The key finding of this project is finding an SHH gene that was unlabeled in the spiny dogfish.
+
 | Item | Value |
 |---|---|
 | Starting protein | SHH |
 | Starting species | *Homo sapiens* |
-| Starting accession | [UniProt Q15465 |
+| Starting accession | UniProt Q15465 |
 | Novel candidate | ES788491.1_ORF3 |
 | Source organism |  | *Squalus acanthias* (spiny dogfish)
 | Source nucleotide record |  | ES788491.1 (EST, clone SA_MX2_12b08; 662 nt), ORF at nt 2-661, + strand, frame 2 
