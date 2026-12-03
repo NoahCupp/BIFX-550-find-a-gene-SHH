@@ -4,8 +4,8 @@ Sequences in FASTA format, the inputs for every later step.
 
 | File | Contents |
 |---|---|
-`query_SHH_Q15465.fasta` | Starting protein (Step 1): human Sonic hedgehog, UniProt Q15465, 462 aa |
-| `novel_Squalus_acanthias_ES788491.1.fasta` | Translated novel candidate (Step 3): ORF3 from EST ES788491.1 (+ strand, frame 2, nt 2-661), 220 aa, partial |
+`data/query_SHH_Q15465.fasta` | Starting protein (Step 1): human Sonic hedgehog, UniProt Q15465, 462 aa |
+| `data/novel_Squalus_acanthias_ES788491.1.fasta` | Translated novel candidate (Step 3): ORF3 from EST ES788491.1 (+ strand, frame 2, nt 2-661), 220 aa, partial |
 
 List the sequences in `msa_input.fasta` with their accessions:
 
